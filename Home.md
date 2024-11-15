@@ -1,5 +1,5 @@
 Welcome to the sd-scripts wiki!
 
-##Stable Diffusion:
+## Stable Diffusion:
 
 [[Step by Step fine‐tuning guide]]
